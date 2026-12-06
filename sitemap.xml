@@ -2,7 +2,7 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url><loc>https://movi-ai.com/</loc><lastmod>2026-11-24</lastmod><changefreq>weekly</changefreq><priority>1.0</priority></url>
   <url><loc>https://movi-ai.com/about/</loc><lastmod>2026-06-28</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
-  <url><loc>https://movi-ai.com/compare/avatar-ai-tools/</loc><lastmod>2026-11-27</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://movi-ai.com/compare/avatar-ai-tools/</loc><lastmod>2026-12-07</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
   <url><loc>https://movi-ai.com/compare/best-ai-video-tools/</loc><lastmod>2026-06-28</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
   <url><loc>https://movi-ai.com/compare/fliki-vs-pictory/</loc><lastmod>2026-12-03</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
   <url><loc>https://movi-ai.com/compare/subtitle-ai-tools/</loc><lastmod>2026-06-28</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
@@ -43,7 +43,7 @@
   <url><loc>https://movi-ai.com/guide/remotion/</loc><lastmod>2026-11-20</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
   <url><loc>https://movi-ai.com/guide/minimax-h3/</loc><lastmod>2026-11-21</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
   <url><loc>https://movi-ai.com/guide/wan-animate/</loc><lastmod>2026-11-21</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
-  <url><loc>https://movi-ai.com/guide/hunyuanvideo/</loc><lastmod>2026-11-20</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://movi-ai.com/guide/hunyuanvideo/</loc><lastmod>2026-12-07</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
   <url><loc>https://movi-ai.com/guide/genmo/</loc><lastmod>2026-11-20</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
   <url><loc>https://movi-ai.com/guide/stable-video-diffusion/</loc><lastmod>2026-11-21</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
   <url><loc>https://movi-ai.com/guide/ltx-2/</loc><lastmod>2026-12-01</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
@@ -88,7 +88,7 @@
   <url><loc>https://movi-ai.com/guide/synthesia-syren/</loc><lastmod>2026-12-06</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
   <url><loc>https://movi-ai.com/guide/suno-visuals/</loc><lastmod>2026-11-18</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
   <url><loc>https://movi-ai.com/guide/heygen-alternatives/</loc><lastmod>2026-10-17</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
-  <url><loc>https://movi-ai.com/guide/heygen-how-to/</loc><lastmod>2026-10-16</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://movi-ai.com/guide/heygen-how-to/</loc><lastmod>2026-12-07</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
   <url><loc>https://movi-ai.com/guide/pictory-alternatives/</loc><lastmod>2026-10-17</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
   <url><loc>https://movi-ai.com/guide/pictory-how-to/</loc><lastmod>2026-10-15</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
   <url><loc>https://movi-ai.com/guide/product-demo-ai-video/</loc><lastmod>2026-10-19</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
@@ -128,8 +128,13 @@
   <url><loc>https://movi-ai.com/guide/chatcut/</loc><lastmod>2026-12-02</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
   <url><loc>https://movi-ai.com/guide/synthesys/</loc><lastmod>2026-12-02</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
   <url><loc>https://movi-ai.com/guide/autoshorts/</loc><lastmod>2026-12-02</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
-  <url><loc>https://movi-ai.com/guide/elai-io/</loc><lastmod>2026-12-02</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://movi-ai.com/guide/elai-io/</loc><lastmod>2026-12-07</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
   <url><loc>https://movi-ai.com/guide/nolang/</loc><lastmod>2026-12-02</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
   <url><loc>https://movi-ai.com/guide/kandinsky-6/</loc><lastmod>2026-12-02</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
   <url><loc>https://movi-ai.com/guide/opusclip/</loc><lastmod>2026-12-02</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://movi-ai.com/guide/d-id-api/</loc><lastmod>2026-12-07</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://movi-ai.com/guide/amazon-nova-reel/</loc><lastmod>2026-12-07</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://movi-ai.com/guide/heygen-mcp/</loc><lastmod>2026-12-07</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://movi-ai.com/guide/d-id-pricing/</loc><lastmod>2026-12-07</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://movi-ai.com/guide/vidnoz-ai-pricing/</loc><lastmod>2026-12-07</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
 </urlset>
